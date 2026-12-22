@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Entorno local
+.venv/
+venv/
+.env
+
+# Archivos del editor y del sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Versión para Netlify (se genera con tools/build_netlify.py)
+dist_netlify/
+frontend/web/py/backend.zip
+.netlify/
