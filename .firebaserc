@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "geopractica-geo2-26"
+  },
+  "targets": {
+    "geopractica-geo2-26": {
+      "hosting": {
+        "smartfoundation": ["smart-foundation-geo2-26"]
+      }
+    }
+  }
+}
