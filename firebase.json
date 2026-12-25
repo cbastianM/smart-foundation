@@ -1,0 +1,13 @@
+{
+  "hosting": [
+    {
+      "target": "smartfoundation",
+      "public": "dist_netlify",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ]
+    }
+  ]
+}
